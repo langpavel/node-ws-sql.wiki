@@ -1,3 +1,5 @@
+This table was extracted from https://www.postgresql.org/docs/devel/static/protocol-message-formats.html
+
 | Chr | Message name                     |Who issue| Bind command.                                                                                                                                           |
 |:---:|:---------------------------------|:-------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `B` | Bind                             | F       | Bind command.                                                                                                                                           |
