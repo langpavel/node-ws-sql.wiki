@@ -1,5 +1,3 @@
-# Autocompletion Queries used by `psql`
-
 ### Search for `ho`:
 ```sql
 SELECT pg_catalog.quote_ident(c.relname)
