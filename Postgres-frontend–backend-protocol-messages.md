@@ -52,16 +52,10 @@ This table was extracted from https://www.postgresql.org/docs/devel/static/proto
 | `Z` | ReadyForQuery                    | B       | ReadyForQuery is sent whenever the backend is ready for a new query cycle.                                                                              |
 | `T` | RowDescription                   | B       | row description.                                                                                                                                        |
 
-## Special messages
+## Other Messages
 
 CancelRequest (F)
-Int32(16)
-Length of message contents in bytes, including self.
 
 SSLRequest (F)
-Int32(8)
-Length of message contents in bytes, including self.
 
 StartupMessage (F)
-Int32
-Length of message contents in bytes, including self.
